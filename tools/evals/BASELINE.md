@@ -2,7 +2,7 @@
 
 ![evals](https://img.shields.io/badge/evals-0%2F198_passing_(0%25)-red)
 
-**Run:** 20261101-110627 | **Model:** see run config | **Result: 0/198 evals passing (0%)**
+**Run:** 20261201-222044 | **Model:** see run config | **Result: 0/198 evals passing (0%)**
 
 Reproduce: `ANTHROPIC_API_KEY=... python3 tools/evals/run_evals.py --all`
 
@@ -57,4 +57,4 @@ Reproduce: `ANTHROPIC_API_KEY=... python3 tools/evals/run_evals.py --all`
 | wacc-computation | 0/5 | FAIL |
 | working-capital-analysis | 0/4 | FAIL |
 
-Raw output: `tools/evals/results/20261101-110627/`
+Raw output: `tools/evals/results/20261201-222044/`
