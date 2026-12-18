@@ -1,6 +1,6 @@
 # Finance Skills for AI Agents
 
-A comprehensive collection of AI agent skills for financial professionals, accountants, and finance teams. Built for technical finance professionals who want AI coding agents to help with financial analysis, auditing, compliance, reporting, and financial engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io).
+A comprehensive collection of AI agent skills covering both professional finance and personal money management. Built for technical finance professionals who want AI coding agents to help with financial analysis, auditing, compliance, reporting, and financial engineering — and for individuals who want help with budgeting, debt payoff, retirement planning, and tax-efficient investing. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io).
 
 Built by [Ayotunde Oso (aka GAJETOso)](https://github.com/GAJETOso) for accountants in oil & gas, banking, insurance, and corporate finance. Need specific help? Open an issue — this is a community-driven resource.
 
@@ -115,6 +115,18 @@ Skills reference each other and build on shared financial context. Most skills c
 | [nlp-earnings-sentiment](./skills/nlp-earnings-sentiment) | Extract sentiment and key insights from earnings calls, annual reports, and financial disclosures using NLP... |
 | [predictive-burn-rate](./skills/predictive-burn-rate) | Forecast cash burn rates, runway, and funding requirements for startups and high-growth companies... |
 
+### Personal Finance
+
+Skills for individuals managing their own money. These are intentionally separate from the professional/institutional skills above and are designed for a general audience.
+
+| Skill | Description |
+| --- | --- |
+| [personal-budgeting](./skills/personal-budgeting) | Build a personal budget using the 50/30/20 rule or zero-based method, track income vs. expenses, and improve savings rate... |
+| [debt-payoff](./skills/debt-payoff) | Model avalanche vs. snowball debt payoff strategies, compare total interest paid, and project months to debt-free... |
+| [retirement-planning](./skills/retirement-planning) | Project a retirement nest egg, identify funding gaps, solve for required monthly contributions, and model safe withdrawal amounts... |
+| [net-worth-tracker](./skills/net-worth-tracker) | Calculate net worth from assets and liabilities, track period-over-period change, and analyse asset allocation and debt ratios... |
+| [tax-efficient-investing](./skills/tax-efficient-investing) | Minimise tax drag on investments by optimising account type (Roth vs. traditional vs. taxable), asset location, and contribution order... |
+
 ## Installation
 
 ### Option 1: CLI Install (Recommended)
@@ -205,6 +217,12 @@ Once installed, just ask your agent to help with financial tasks:
 
 "Prepare consolidated financial statements for our group"
 → Uses corporate-consolidation skill
+
+"I have $4,500 in credit card debt at 22% and a $12,000 student loan at 5%. Which should I pay off first?"
+→ Uses debt-payoff skill
+
+"I'm 35 with $45,000 saved. How much do I need to contribute monthly to retire with $1.5M at 65?"
+→ Uses retirement-planning skill
 ```
 
 You can also invoke skills directly:
@@ -260,6 +278,13 @@ You can also invoke skills directly:
 ### 🤖 Advanced Analytics
 * `nlp-earnings-sentiment` - NLP for financial documents
 * `predictive-burn-rate` - Cash runway forecasting
+
+### 💰 Personal Finance
+* `personal-budgeting` - 50/30/20 rule, zero-based budgeting, savings rate
+* `debt-payoff` - Avalanche vs. snowball, total interest comparison
+* `retirement-planning` - Nest egg projection, gap analysis, safe withdrawal
+* `net-worth-tracker` - Asset/liability snapshot, period-over-period change
+* `tax-efficient-investing` - Tax drag, Roth vs. traditional, asset location
 
 ## Compliance & Regulatory Support
 
@@ -391,10 +416,11 @@ Connect: [GitHub](https://github.com/GAJETOso)
 ## Roadmap
 
 ### ✅ Completed
-- [x] 43 core financial skills
+- [x] 43 core professional finance skills
 - [x] IFRS/GAAP compliance mapping
 - [x] Industry-specific skills (oil & gas, banking, insurance)
 - [x] AI agent integration (Claude Code, Cursor)
+- [x] Personal finance skill category (budgeting, debt payoff, retirement, net worth, tax-efficient investing)
 
 ### 🚧 In Progress
 - [ ] Interactive skill tutorials with Python notebooks
