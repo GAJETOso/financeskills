@@ -59,16 +59,25 @@ Complete overview of all FinanceSkills organized by category, complexity, and in
 | [working-capital-analysis](./skills/working-capital-analysis) | Analysis | Intermediate | General | treasury-management, financial-analysis | CCC, DSO/DIO/DPO, cash release programs |
 | [three-statement-modeling](./skills/three-statement-modeling) | Analysis | Intermediate | General | budget-forecast, company-valuation | Integrated models, revolver plugs, balance checks |
 | [cvp-breakeven](./skills/cvp-breakeven) | Analysis | Beginner | Management Accounting | product-profitability | Breakeven, contribution margin, special orders |
+| **Personal Finance** |
+| [personal-budgeting](./skills/personal-budgeting) | Personal Finance | Beginner | General | None | 50/30/20 budgeting, zero-based budget, savings rate |
+| [debt-payoff](./skills/debt-payoff) | Personal Finance | Beginner | General | None | Debt avalanche, debt snowball, payoff scheduling |
+| [retirement-planning](./skills/retirement-planning) | Personal Finance | Intermediate | General | personal-budgeting | FV projections, gap analysis, contribution solver |
+| [net-worth-tracker](./skills/net-worth-tracker) | Personal Finance | Beginner | General | None | Net worth calculation, asset allocation, period change |
+| [tax-efficient-investing](./skills/tax-efficient-investing) | Personal Finance | Intermediate | General | retirement-planning | Tax drag, Roth vs traditional, asset location |
 
 ## Complexity Levels
 
-### Beginner (10 skills)
+### Beginner (13 skills)
 **Time to proficiency**: 1-2 weeks  
 **Prerequisites**: Basic accounting knowledge
 
 - financial-analysis
 - budget-forecast
 - audit-checklist
+- personal-budgeting
+- debt-payoff
+- net-worth-tracker
 - None required for these core skills
 
 **Recommended learning order**:
@@ -76,7 +85,7 @@ Complete overview of all FinanceSkills organized by category, complexity, and in
 2. budget-forecast → Apply analysis to planning and forecasting
 3. audit-checklist → Understand control frameworks and testing
 
-### Intermediate (20 skills)
+### Intermediate (22 skills)
 **Time to proficiency**: 2-4 weeks  
 **Prerequisites**: Beginner skills + industry experience
 
@@ -92,6 +101,8 @@ Complete overview of all FinanceSkills organized by category, complexity, and in
 - wacc-computation
 - variance-analysis
 - earned-value-mgmt
+- retirement-planning
+- tax-efficient-investing
 
 **Recommended learning order**:
 1. statement-preparation → Master financial reporting
@@ -168,6 +179,13 @@ Level 5: Emerging & Advanced Analytics
 ├── nlp-earnings-sentiment [requires: financial-analysis]
 ├── predictive-burn-rate [requires: budget-forecast, treasury-management]
 └── crypto-accounting [requires: financial-analysis]
+
+Personal Finance (Standalone / Cross-Reference)
+├── personal-budgeting [standalone]
+├── debt-payoff [standalone]
+├── net-worth-tracker [standalone]
+├── retirement-planning [requires: personal-budgeting]
+└── tax-efficient-investing [requires: retirement-planning]
 ```
 
 ## Skills by Use Case
@@ -240,6 +258,13 @@ Level 5: Emerging & Advanced Analytics
 3. budget-forecast → Production planning
 4. earned-value-mgmt → Project cost control
 
+#### Personal Finance
+1. personal-budgeting → Set up income and spending plan
+2. debt-payoff → Eliminate debt with avalanche or snowball
+3. net-worth-tracker → Measure financial progress
+4. retirement-planning → Project nest egg and contribution needs
+5. tax-efficient-investing → Maximize after-tax wealth growth
+
 ## Skills by Accounting Standard
 
 ### IFRS-Focused Skills
@@ -270,6 +295,11 @@ Level 5: Emerging & Advanced Analytics
 - lbo-modeling
 - startup-valuation
 - All analytics skills
+- personal-budgeting
+- debt-payoff
+- net-worth-tracker
+- retirement-planning
+- tax-efficient-investing
 
 ## Recommended Learning Paths
 
@@ -320,6 +350,15 @@ Level 5: Emerging & Advanced Analytics
 2. **Month 2**: ai-anomaly-detection, predictive-burn-rate
 3. **Month 3**: nlp-earnings-sentiment, risk-assessment
 4. **Month 4**: Industry-specific advanced skill
+
+### Path 7: Personal Finance Essentials
+**Goal**: Take control of your personal financial life
+
+1. **Week 1-2**: personal-budgeting → Build your 50/30/20 or zero-based budget
+2. **Week 3-4**: debt-payoff → Create and run your debt elimination plan
+3. **Month 2**: net-worth-tracker → Establish your financial baseline and track progress
+4. **Month 3**: retirement-planning → Project your nest egg and set contribution targets
+5. **Month 4**: tax-efficient-investing → Maximize after-tax returns across account types
 
 ## Cross-Functional Skill Combinations
 
